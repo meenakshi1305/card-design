@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Card</title>
+  </head>
+  <body>
+    <div class="cardHolder">
+      <div class="card1">
+        <div class="cardCount1">
+          <h1>1</h1>
+        </div>
+
+        <div class="cardContent">
+          <h3>Engineer CPP</h3>
+          <div class="ptag">
+            <p>Lorem ipsum dolor elit.</p>
+            <p>Maxime, placeat?</p>
+            <p>Possimus magnam</p>
+          </div>
+          <div class="btn1"><button>HTML5</button></div>
+        </div>
+      </div>
+
+      <div class="card2">
+        <div class="cardCount2">
+          <h1>2</h1>
+        </div>
+        <div class="cardContent">
+          <h3>Engineer CPP</h3>
+          <div class="ptag">
+            <p>Lorem ipsum dolor elit.</p>
+            <p>Maxime, placeat?</p>
+            <p>Possimus magnam</p>
+          </div>
+          <div class="btn2"><button>CSS3</button></div>
+        </div>
+      </div>
+      <div class="card3">
+        <div class="cardCount3">
+          <h1>3</h1>
+        </div>
+        <div class="cardContent">
+          <h3>Engineer CPP</h3>
+          <div class="ptag">
+            <p>Lorem ipsum dolor elit.</p>
+            <p>Maxime, placeat?</p>
+            <p>Possimus magnam</p>
+          </div>
+          <div class="btn3"><button>HTML5</button></div>
+        </div>
+      </div>
+      <div class="card4">
+        <div class="cardCount4">
+          <h1>4</h1>
+        </div>
+        <div class="cardContent">
+          <h3>Engineer CPP</h3>
+          <div class="ptag">
+            <p>Lorem ipsum dolor elit.</p>
+            <p>Maxime, placeat?</p>
+            <p>Possimus magnam</p>
+          </div>
+          <div class="btn4"><button>CSS3</button></div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <style>
+    * {
+      position: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background-image: linear-gradient(
+        35deg,
+        rgb(144, 144, 144),
+        rgb(169, 169, 169),
+        rgb(231, 234, 232)
+      );
+    }
+    .cardHolder {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 10%;
+    }
+    .cardHolder .card1 {
+      height: 400px;
+      width: 500px;
+      border-radius: 20px;
+      background-color: #fff;
+      margin: 20px;
+      box-shadow: 5px 5px 5px rgb(57, 57, 57);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cardHolder .card2 {
+      height: 400px;
+      width: 500px;
+      border-radius: 20px;
+      background-color: #fff;
+      margin: 20px;
+      box-shadow: 5px 5px 5px rgb(57, 57, 57);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cardHolder .card3 {
+      height: 400px;
+      width: 500px;
+      border-radius: 20px;
+      background-color: #fff;
+      margin: 20px;
+      box-shadow: 5px 5px 5px rgb(57, 57, 57);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .cardCount1 {
+      height: 300px;
+      color: white;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      clip-path: ellipse(150% 100% at 110% 0%);
+      background: linear-gradient(35deg, #ed1818);
+    }
+    .cardCount2 {
+      height: 300px;
+      color: white;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      clip-path: ellipse(150% 100% at 110% 0%);
+      background: linear-gradient(35deg, rgb(162, 29, 206));
+    }
+    .cardCount3 {
+      height: 300px;
+      color: white;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      clip-path: ellipse(150% 100% at 110% 0%);
+      background: linear-gradient(35deg, rgb(30, 93, 209));
+    }
+    .cardCount4 {
+      height: 300px;
+      color: white;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      clip-path: ellipse(150% 100% at 110% 0%);
+      background: linear-gradient(35deg, rgb(30, 214, 156));
+      border-radius: 20px;
+    }
+    .cardHolder .card4 {
+      height: 400px;
+      width: 500px;
+      border-radius: 20px;
+      background-color: #fff;
+      margin: 20px;
+      box-shadow: 5px 5px 5px rgb(57, 57, 57);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    h1 {
+      margin-top: 100px;
+      font-size: 50px;
+      font-weight: 500;
+    }
+    .cardHolder.card1 .cardCount {
+      color: aliceblue;
+    }
+    .cardHolder.card1 .cardContent {
+      color: black;
+      text-align: center;
+    }
+    .ptag {
+      margin-top: 20px;
+    }
+    .btn1 button {
+      background-color: red;
+      border-radius: 30px;
+      height: 25px;
+      width: 100px;
+      border: none;
+      color: #fff;
+      margin: 20px;
+    }
+    .btn2 button {
+      background-color: rgb(162, 29, 206);
+      border-radius: 30px;
+      height: 25px;
+      width: 100px;
+      border: none;
+      color: #fff;
+      margin: 20px;
+    }
+    .btn3 button {
+      background-color: rgb(30, 93, 209);
+      border-radius: 30px;
+      height: 25px;
+      width: 100px;
+      border: none;
+      color: #fff;
+      margin: 20px;
+    }
+    .btn4 button {
+      background-color: rgb(30, 214, 156);
+      border-radius: 30px;
+      height: 25px;
+      width: 100px;
+      border: none;
+      color: #fff;
+      margin: 20px;
+    }
+  </style>
+</html>
